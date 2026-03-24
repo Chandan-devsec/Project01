@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}About Us - Jewelry Designer{% endblock title %}
+
+{% block content %}
+<div class="container py-5">
+  <div class="row">
+    <div class="col-lg-8 mx-auto">
+      <h1 class="mb-4">
+        <i class="fas fa-gem"></i> About Jewelry Designer
+      </h1>
+      
+      <h3>Our Story</h3>
+      <p>Welcome to Jewelry Designer, where timeless elegance meets contemporary craftsmanship. Since our inception, we've been dedicated to creating exquisite jewelry pieces that celebrate life's most precious moments.</p>
+      
+      <h3 class="mt-4">Our Mission</h3>
+      <p>We believe that every piece of jewelry tells a story. Our mission is to craft beautiful, high-quality jewelry that resonates with your personal style and celebrates your individuality. Each design is carefully created with attention to detail and passion for excellence.</p>
+      
+      <h3 class="mt-4">Why Choose Us?</h3>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item">
+          <i class="fas fa-check-circle text-success"></i> Premium Quality Materials
+        </li>
+        <li class="list-group-item">
+          <i class="fas fa-check-circle text-success"></i> Expert Craftsmanship
+        </li>
+        <li class="list-group-item">
+          <i class="fas fa-check-circle text-success"></i> Unique Designs
+        </li>
+        <li class="list-group-item">
+          <i class="fas fa-check-circle text-success"></i> Customer Satisfaction Guaranteed
+        </li>
+        <li class="list-group-item">
+          <i class="fas fa-check-circle text-success"></i> Personalized Service
+        </li>
+      </ul>
+      
+      <h3 class="mt-4">Our Collections</h3>
+      <p>We offer a diverse range of jewelry including:</p>
+      <div class="row mt-3">
+        <div class="col-md-4 text-center">
+          <i class="fas fa-ring fa-2x text-warning mb-2"></i>
+          <h5>Rings</h5>
+        </div>
+        <div class="col-md-4 text-center">
+          <i class="fas fa-necklace fa-2x text-warning mb-2"></i>
+          <h5>Necklaces</h5>
+        </div>
+        <div class="col-md-4 text-center">
+          <i class="fas fa-diamond fa-2x text-warning mb-2"></i>
+          <h5>Bracelets</h5>
+        </div>
+      </div>
+      
+      <div class="alert alert-light border-top border-bottom mt-4">
+        <h5>Get in Touch</h5>
+        <p>Have questions about our jewelry? <a href="{% url 'contact' %}">Contact us today</a> and let our team help you find the perfect piece.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
